@@ -1,0 +1,6 @@
+data/
+logs/
+ECG-Reconstruction-12Lead/
+*.zip
+*.pyc
+__pycache__/
